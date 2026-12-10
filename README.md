@@ -1,3 +1,4 @@
+![logo](https://github.com/Rajkumargaur1978/Rajkumargaur1978/blob/main/rk.gif)
 <h1 align="center">Hi 👋, I'm Rajkumar</h1>
 <h3 align="center">Researcher</h3>
 <img align="right" alt="coding" width="400" src="https://i.pinimg.com/originals/f2/b7/6f/f2b76f4307933686bec32ad39d5857c0.gif" >
